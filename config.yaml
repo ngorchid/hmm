@@ -1,0 +1,19 @@
+ticker:
+  - name: ^GSPC
+    name_IB: SPY
+    start_dev: 2020-01-01
+    end_dev: 2024-12-31
+    start_test: 2025-01-01
+    end_test: 2026-03-31
+#  - name: EURUSD=X
+#    name_IB: EURUSD
+#    start_dev: 2020-01-01
+#    end_dev: 2024-12-31
+#    start_test: 2025-01-01
+#    end_test: 2026-03-31
+#  - name: USDCHF=X
+#    name_IB: USDCHF
+#    start_dev: 2020-01-01
+#    end_dev: 2024-12-31
+#    start_test: 2025-01-01
+#    end_test: 2026-03-31

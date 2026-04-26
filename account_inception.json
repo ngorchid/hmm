@@ -1,0 +1,29 @@
+{
+  "CHF": {
+    "TotalCashBalance": "21421.50",
+    "UnrealizedPnL": "0.00"
+  },
+  "JPY": {
+    "TotalCashBalance": "-4354683.00",
+    "UnrealizedPnL": "0.00"
+  },
+  "EUR": {
+    "TotalCashBalance": "1040848.27",
+    "UnrealizedPnL": "0.00",
+    "NetLiquidation": [
+      "DUM641027",
+      "NetLiquidation",
+      "1004690.63",
+      "EUR",
+      ""
+    ]
+  },
+  "GBP": {
+    "TotalCashBalance": "10005.29",
+    "UnrealizedPnL": "0.00"
+  },
+  "USD": {
+    "TotalCashBalance": "-129464.74",
+    "UnrealizedPnL": "2107.17"
+  }
+}
